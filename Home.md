@@ -20,5 +20,5 @@ The following types of BoM can be created:
 * Multi body parts (Part/Part Design)
 
 ## License:
-LGPL2.+ (See)
+LGPL2.+ (See Licence)
 
