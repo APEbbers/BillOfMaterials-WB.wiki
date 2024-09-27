@@ -42,6 +42,19 @@ The following settings are available:
 - Set extra columns. (See paragrapgh "Set extra columns").  
 
 #### Set extra columns
+<img src="https://github.com/user-attachments/assets/b18f5808-93e8-4327-aeba-f7bd13b0859d" height="500">  
+
+You can add extra columns based on object properties. These are the properties that you find on the property panel.
+To add extra properties as columns to the BoM, take the following steps:  
+1. Select an item in the tree. For example a body.
+1. Click on the load button. All available properties will appear in the list on the left.
+1. In this list select a property and press "+". The property will appear in the list on the right.  
+The order of the properties on the right will be used as order for the extra columns in the BoM. You can change the order with the sort commands.  
+
+You can also add proprties manually. Enter the name of the property you want to add and press on the ArrowUp button.  
+
+On the bottom of the dialog are standard buttons and a reset button.  
+
 
 ### Debug settings  
 When in the preference menu debug mode is enabled, the following functions will be available, in case there is an issue:
